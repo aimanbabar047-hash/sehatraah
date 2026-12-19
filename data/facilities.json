@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "SAMPLE Laboratory 1",
+    "type": "lab",
+    "address": null,
+    "phone": null,
+    "services": ["blood test", "urine test"],
+    "hours": null,
+    "source": "Sample data. M4 will replace this with checked data.",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 2,
+    "name": "SAMPLE Clinic 1",
+    "type": "clinic",
+    "address": null,
+    "phone": null,
+    "services": ["general checkup"],
+    "hours": null,
+    "source": "Sample data. M4 will replace this with checked data.",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 3,
+    "name": "SAMPLE Hospital 1",
+    "type": "hospital",
+    "address": null,
+    "phone": null,
+    "services": ["emergency", "general ward"],
+    "hours": null,
+    "source": "Sample data. M4 will replace this with checked data.",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 4,
+    "name": "SAMPLE Pharmacy 1",
+    "type": "pharmacy",
+    "address": null,
+    "phone": null,
+    "services": ["medicine counter"],
+    "hours": null,
+    "source": "Sample data. M4 will replace this with checked data.",
+    "verified": false,
+    "last_verified": null
+  }
+]
