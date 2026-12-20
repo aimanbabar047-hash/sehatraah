@@ -1,44 +1,36 @@
-# \# SehatRaah Backend (FastAPI)
+# Backend (FastAPI + Gemini)
 
-# 
+API that classifies a user's healthcare need and returns matching facilities.
 
-# \## Run instructions
+## Files
 
-# 
+| File | Purpose |
+|---|---|
+| `main.py` | FastAPI app and endpoints |
+| `ai_service.py` | `classify(query)` using Gemini, plus keyword fallback |
+| `prompts.py` | System prompt and safety rules |
+| `test_ai.py` | Quick manual test of the AI logic |
 
-# 1\. cd backend
+## Run
 
-# 2\. py -3 -m venv venv
+```bash
+python -m venv venv
+venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+copy .env.example .env         # then add your GEMINI_API_KEY
+uvicorn main:app --reload
+```
 
-# 3\. venv\\Scripts\\activate
+Docs: <http://127.0.0.1:8000/docs>
 
-# 4\. pip install -r requirements.txt
+## Endpoints
 
-# 5\. pip install fastapi uvicorn
+- `GET /` health check
+- `POST /navigate` body: `{ "query": "user text" }`
+- `GET /facilities` optional `?type=lab`
 
-# 6\. Create a file named .env in the backend folder with:
+Facilities are read from `../data/facilities.json`. Response format: [`../docs/API_FORMAT.md`](../docs/API_FORMAT.md)
 
-# &#x20;  GEMINI\_API\_KEY=your\_key\_here
+## Safety
 
-# 7\. uvicorn main:app --reload
-
-# 8\. Open http://127.0.0.1:8000/docs to test.
-
-# 
-
-# \## Endpoints
-
-# 
-
-# \- GET  /            Health check
-
-# \- POST /navigate    Body: { "query": "user text" }
-
-# \- GET  /facilities  Optional: ?type=lab
-
-# 
-
-# Facility data is read from data/facilities.json.
-
-# Response format: see docs/API\_FORMAT.md
-
+The system prompt forbids diagnosis, prescriptions and treatment advice, and marks emergency wording as urgent. If the AI call fails, `fallback_classify()` uses keyword rules so the app keeps working.
