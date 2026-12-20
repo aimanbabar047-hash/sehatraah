@@ -1,0 +1,39 @@
+.page { max-width: 720px; margin: 0 auto; padding: 24px 16px 40px; font-family: Arial, sans-serif; color: #1f2937; }
+.header { text-align: center; margin-bottom: 20px; }
+.header h1 { color: #0f766e; margin: 0 0 6px; font-size: 2rem; }
+.header p { margin: 0; color: #4b5563; }
+
+.searchbox { display: flex; gap: 8px; }
+.searchbox input { flex: 1; padding: 12px; font-size: 1rem; border: 1px solid #bfc5cc; border-radius: 8px; }
+.searchbox button { padding: 12px 20px; font-size: 1rem; background: #0f766e; color: #fff; border: 0; border-radius: 8px; cursor: pointer; }
+.searchbox button:disabled { background: #7fb5ae; cursor: default; }
+
+.examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 20px; }
+.chip { padding: 6px 12px; font-size: 0.85rem; background: #e6f4f1; color: #0f766e; border: 1px solid #b5dcd5; border-radius: 999px; cursor: pointer; }
+
+.alert { padding: 12px 14px; border-radius: 8px; margin-bottom: 14px; }
+.alert.error { background: #fee2e2; color: #991b1b; }
+.alert.urgent { background: #fef2f2; color: #b91c1c; border: 2px solid #dc2626; }
+.alert.info { background: #f3f4f6; color: #374151; }
+
+.summary { background: #e6f4f1; padding: 14px; border-radius: 8px; margin-bottom: 14px; }
+.summary p { margin: 8px 0 0; }
+
+.card { border: 1px solid #d1d5db; border-radius: 10px; padding: 14px; margin-bottom: 12px; background: #fff; }
+.card h3 { margin: 0; font-size: 1.1rem; }
+.card p { margin: 6px 0; font-size: 0.95rem; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+.card-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.source { font-size: 0.75rem; color: #6b7280; }
+
+.tag { background: #0f766e; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; white-space: nowrap; }
+.tag.big { font-size: 0.9rem; }
+.badge { padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: bold; }
+.badge.ok { background: #dcfce7; color: #166534; }
+.badge.warn { background: #fef3c7; color: #92400e; }
+
+.disclaimer { margin-top: 28px; font-size: 0.8rem; color: #6b7280; text-align: center; border-top: 1px solid #e5e7eb; padding-top: 12px; }
+
+@media (max-width: 480px) {
+  .searchbox { flex-direction: column; }
+}
