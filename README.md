@@ -185,11 +185,12 @@ Full format: [`docs/API_FORMAT.md`](docs/API_FORMAT.md)
 
 | Role | Name |
 |---|---|
-| Team Lead, AI and Backend | |
-| Frontend and UI | |
-| Data | |
-| Testing and QA | |
-| Research and Presentation | |
+| Team Lead, AI and Backend | Aiman Babar|
+| Frontend and UI | Muhammad Taqi |
+| Backend | Muhammad Abbas |
+| Data | Maryam |
+| Testing and QA | Eshal |
+| Research and Presentation | Nida |
 
 ## Contributing
 
