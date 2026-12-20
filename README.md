@@ -125,7 +125,7 @@ pip install -r demo/requirements.txt
 streamlit run demo/app.py
 ```
 
-Open <http://localhost:8501>
+Open <https://sehatraah-elb9umfujmtmgkwmkazaat.streamlit.app/>
 
 ## API
 
