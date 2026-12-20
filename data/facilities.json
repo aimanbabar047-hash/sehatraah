@@ -1,49 +1,179 @@
 [
   {
     "id": 1,
-    "name": "SAMPLE Laboratory 1",
+    "name": "IDC Lab & Diagnostic Center - People's Colony",
     "type": "lab",
-    "address": null,
-    "phone": null,
-    "services": ["blood test", "urine test"],
-    "hours": null,
-    "source": "Sample data. M4 will replace this with checked data.",
+    "address": "563-B, Satiana Road, Block B, People's Colony No 1, Faisalabad",
+    "phone": "+92 311 1000432",
+    "services": [
+      "clinical pathology",
+      "hematology",
+      "microbiology",
+      "PCR",
+      "immunology",
+      "MRI",
+      "CT scan",
+      "digital X-ray",
+      "ultrasound"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
     "verified": false,
     "last_verified": null
   },
   {
     "id": 2,
-    "name": "SAMPLE Clinic 1",
-    "type": "clinic",
-    "address": null,
-    "phone": null,
-    "services": ["general checkup"],
-    "hours": null,
-    "source": "Sample data. M4 will replace this with checked data.",
+    "name": "IDC Lab & Diagnostic Center - Gulberg Road",
+    "type": "lab",
+    "address": "Fatima Centre, Main Gulberg Rd, opp. National Hospital, Gobindpura, Faisalabad",
+    "phone": "+92 311 1000432",
+    "services": [
+      "blood sample collection",
+      "ultrasound"
+    ],
+    "hours": "8AM-11:30PM",
+    "source": "Google Maps, 20 Dec 2026",
     "verified": false,
     "last_verified": null
   },
   {
     "id": 3,
-    "name": "SAMPLE Hospital 1",
-    "type": "hospital",
-    "address": null,
-    "phone": null,
-    "services": ["emergency", "general ward"],
-    "hours": null,
-    "source": "Sample data. M4 will replace this with checked data.",
+    "name": "Faisalabad Diagnostic Center (FDC)",
+    "type": "lab",
+    "address": "Gateway Tower, Gate Chowk, Satiana Rd, beside Hardees, Batala Colony, Faisalabad",
+    "phone": "+92 328 9663300",
+    "services": null,
+    "hours": "8AM-11PM",
+    "source": "Google Maps, 20 Dec 2026",
     "verified": false,
     "last_verified": null
   },
   {
     "id": 4,
-    "name": "SAMPLE Pharmacy 1",
+    "name": "Allied Hospital Faisalabad",
+    "type": "hospital",
+    "address": "Masjid Ismail Rd, Faisalabad",
+    "phone": "+92 41 9210095",
+    "services": [
+      "government hospital",
+      "day care center",
+      "BSL-III lab"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 5,
+    "name": "Aziz Fatimah Hospital (AFH)",
+    "type": "hospital",
+    "address": "Raja Road, Lahore - Sheikhupura - Faisalabad Rd, Gulistan Colony, Faisalabad",
+    "phone": "+92 41 8780910",
+    "services": [
+      "emergency care",
+      "gynecology"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 6,
+    "name": "National Hospital Faisalabad",
+    "type": "hospital",
+    "address": "Gulberg Rd, Jinnah Colony, Faisalabad",
+    "phone": "+92 41 2611496",
+    "services": null,
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 7,
+    "name": "Social Security Hospital Faisalabad",
+    "type": "hospital",
+    "address": "Susan Road, Block Z, Madina Town, Faisalabad",
+    "phone": "+92 41 9220411",
+    "services": [
+      "routine vaccinations",
+      "health check-ups"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 8,
+    "name": "Chughtai Medical Center Faisalabad",
+    "type": "clinic",
+    "address": "Satiana Rd, near Mobilink Jazz office, D Ground, Block B, People's Colony No 1, Faisalabad",
+    "phone": "+92 345 8374973",
+    "services": null,
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 9,
+    "name": "Lyallpur Executive Clinic",
+    "type": "clinic",
+    "address": "564-B, People Colony No.1, Satiana Road, Faisalabad",
+    "phone": "+92 41 8731333",
+    "services": [
+      "consultant doctors"
+    ],
+    "hours": "7AM-11PM",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 10,
+    "name": "Care Pharmacy - Raja Road",
     "type": "pharmacy",
-    "address": null,
-    "phone": null,
-    "services": ["medicine counter"],
-    "hours": null,
-    "source": "Sample data. M4 will replace this with checked data.",
+    "address": "Raja Rd, Gulistan Colony, Faisalabad",
+    "phone": "+92 41 5385333",
+    "services": [
+      "medicines",
+      "home delivery"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 11,
+    "name": "Mujahid Pharmacy",
+    "type": "pharmacy",
+    "address": "Susan Road, Officer Colony 1, Faisalabad",
+    "phone": "+92 41 8726463",
+    "services": [
+      "medicines",
+      "home delivery"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
+    "verified": false,
+    "last_verified": null
+  },
+  {
+    "id": 12,
+    "name": "FUZON Pharmacy",
+    "type": "pharmacy",
+    "address": "Imtiaz Shaheed Road, Block X, near Prime Care Hospital, Madina Town, Faisalabad",
+    "phone": "+92 339 4044646",
+    "services": [
+      "medicines",
+      "home delivery"
+    ],
+    "hours": "Open 24 hours",
+    "source": "Google Maps, 20 Dec 2026",
     "verified": false,
     "last_verified": null
   }
