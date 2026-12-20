@@ -7,14 +7,25 @@ from prompts import SYSTEM_PROMPT
 
 load_dotenv()
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+_client = None
 
 EMERGENCY_WORDS = [
     "chest pain", "seene mein dard", "seene me dard", "saans", "behosh",
     "bleeding", "khoon", "stroke", "heart attack", "accident",
     "سینے میں درد", "سانس", "بے ہوش", "خون",
 ]
+
+
+def get_client():
+    """Create the Gemini client only when it is needed."""
+    global _client
+    if _client is None:
+        key = os.getenv("GEMINI_API_KEY")
+        if not key:
+            raise RuntimeError("GEMINI_API_KEY is not set")
+        _client = genai.Client(api_key=key)
+    return _client
 
 
 def fallback_classify(query: str) -> dict:
@@ -24,7 +35,7 @@ def fallback_classify(query: str) -> dict:
     category = "unknown"
     if urgent:
         category = "hospital"
-    elif any(w in q for w in ["test", "report", "lab", "ٹیسٹ", "ٹیسٹ"]):
+    elif any(w in q for w in ["test", "report", "lab", "ٹیسٹ"]):
         category = "lab"
     elif any(w in q for w in ["dawai", "dawa", "medicine", "pharmacy", "دوا"]):
         category = "pharmacy"
@@ -45,7 +56,7 @@ def fallback_classify(query: str) -> dict:
 def classify(query: str) -> dict:
     """Main function. The backend calls this with the user's text."""
     try:
-        resp = client.models.generate_content(
+        resp = get_client().models.generate_content(
             model=MODEL,
             contents=query,
             config=types.GenerateContentConfig(

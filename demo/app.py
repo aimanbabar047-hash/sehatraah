@@ -1,10 +1,19 @@
 import html
 import json
+import os
 import sys
 from pathlib import Path
 from urllib.parse import quote_plus
 
 import streamlit as st
+
+# Copy Streamlit Cloud secrets into environment variables
+try:
+    for _k in ("GEMINI_API_KEY", "GEMINI_MODEL"):
+        if _k in st.secrets:
+            os.environ.setdefault(_k, str(st.secrets[_k]))
+except Exception:
+    pass
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "backend"))
